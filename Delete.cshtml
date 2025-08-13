@@ -1,0 +1,20 @@
+@model Employee
+@{
+    ViewData["Title"] = "Delete Employee";
+}
+<div class="container mt-5">
+    <h2>Delete Employee</h2>
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label">Name</label>
+            <input asp-for="Name" class="form-control" readonly />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Email" class="form-label">Email</label>
+            <input asp-for="Email" class="form-control" readonly />
+        </div>
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a href="/Employee/Table" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
